@@ -1,8 +1,10 @@
 package com.example;
 
+import java.io.File;
+
 public class FilePathService {
-    // Co tinh dung dau gach cheo nguoc cua Windows de gay loi tren Linux/macOS
+    // Dung File.separator de tu dong thich nghi voi moi he dieu hanh
     public String getPath(String folder, String filename) {
-        return folder + "\\" + filename;
+        return folder + File.separator + filename;
     }
 }
